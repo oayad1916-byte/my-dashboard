@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <title>Dashboard</title>
+</head>
+
+<body>
+  <!--Sidebar-->
+  <aside class="sidebar">
+    <button class="open-btn"><i class="fa-solid fa-angles-left"></i></button>
+    <h2><a href="index.html"> Nexora</a></h2>
+    <ul class="nav">
+      <li>
+        <a href="index.html"><i class="fa-solid fa-table-cells-large"></i><span>Dashboard</span>
+        </a>
+      </li>
+      <li>
+        <a href="products.html"><i class="fa-solid fa-box"></i><span>Products</span>
+        </a>
+      </li>
+      <li>
+        <a href=""><i class="fa-solid fa-shapes"></i><span>Categories</span>
+        </a>
+      </li>
+      <li>
+        <a href=""><i class="fa-solid fa-users"></i><span>Customers</span>
+        </a>
+      </li>
+      <li>
+        <a href=""><i class="fa-solid fa-list-check"></i> <span>Inventory</span></a>
+      </li>
+      <li>
+        <a href=""><i class="fa-solid fa-square-poll-vertical"></i>
+          <span>Reports</span></a>
+      </li>
+      <li>
+        <a href=""><i class="fa-solid fa-gear"></i><span>Settings</span> </a>
+      </li>
+      <li class="sign-out">
+        <a href=""><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Sign Out</span>
+        </a>
+      </li>
+    </ul>
+  </aside>
+
+  <header>
+    <section class="header">
+      <ul>
+        <li><i class="fa-solid fa-magnifying-glass"></i></li>
+        <button class="dark-mode"><i class="fa-solid fa-moon"></i></button>
+        <li><i class="fa-solid fa-bell"></i></li>
+        <li><i class="fa-solid fa-envelope"></i></li>
+        <li><i class="fa-solid fa-user"></i></li>
+      </ul>
+    </section>
+    <main class="cards">
+      <a href="products.html" class="products">
+        <div class="text-products">
+          <p>Products</p>
+          <h2>234</h2>
+        </div>
+        <i class="fa-solid fa-box"></i>
+      </a>
+
+      <div class="Categories">
+        <div class="text-Categories">
+          <p>Categories</p>
+          <h2>43</h2>
+        </div>
+        <i class="fa-solid fa-shapes"></i>
+      </div>
+
+      <div class="customers">
+        <div class="text-customers">
+          <p>Customers</p>
+          <h2>2334</h2>
+        </div>
+        <i class="fa-solid fa-users"></i>
+      </div>
+
+      <div class="alerts">
+        <div class="text-alerts">
+          <p>Alerts</p>
+          <h2>23</h2>
+        </div>
+        <i class="fa-solid fa-bell-slash"></i>
+      </div>
+    </main>
+    <div class="charts">
+      <div class="products-chart">
+        <canvas id="products-chart"></canvas>
+      </div>
+
+      <div class="customers-chart">
+        <canvas id="customers-chart"></canvas>
+      </div>
+    </div>
+  </header>
+  <script src="main.js"></script>
+</body>
+
+</html>
